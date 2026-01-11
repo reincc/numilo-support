@@ -7,38 +7,51 @@
     <style>
         body { font-family: Arial, sans-serif; line-height: 1.6; margin: 0; padding: 20px; background: #f9f9f9; }
         .container { max-width: 800px; margin: auto; background: #fff; padding: 20px; border-radius: 8px; }
+        .lang-selector { text-align: right; margin-bottom: 20px; }
+        .lang-selector select { padding: 8px 12px; font-size: 14px; border: 1px solid #ddd; border-radius: 4px; background: #fff; cursor: pointer; }
         h1 { color: #333; }
         p { color: #555; }
         a { color: #0066cc; }
     </style>
 </head>
-<body>
+<body data-page="privacy">
     <div class="container">
-        <h1>Numilo 隐私政策</h1>
-        <p>生效日期：<strong>[2026‑01‑01]</strong></p>
+        <div class="lang-selector">
+            <select id="langSelector">
+                <option value="zh-CN">简体中文</option>
+                <option value="zh-HK">繁體中文</option>
+                <option value="en">English</option>
+            </select>
+        </div>
+        
+        <h1 data-i18n="title">Numilo 隐私政策</h1>
+        <p><span data-i18n="effectiveDate">生效日期：</span><strong>[2026‑01‑01]</strong></p>
 
-        <h2>1. 简介</h2>
-        <p>欢迎使用 Numilo（以下简称“本应用”）。我们非常重视用户的隐私与数据安全。本隐私政策旨在向您说明我们如何处理您的信息。</p>
+        <h2 data-i18n="introTitle">1. 简介</h2>
+        <p data-i18n="intro" data-i18n-html>欢迎使用 Numilo（以下简称"本应用"）。我们非常重视用户的隐私与数据安全。本隐私政策旨在向您说明我们如何处理您的信息。</p>
 
-        <h2>2. 不收集用户数据</h2>
-        <p>本应用 <strong>不会主动收集、上传或分享任何个人数据或行为数据</strong>。所有用户信息（如账目、流水、备注等）都仅保存在您的设备本地，不传输到任何服务器或第三方。不会进行云同步、上传备份或后台收集。</p>
+        <h2 data-i18n="noDataTitle">2. 不收集用户数据</h2>
+        <p data-i18n="noData" data-i18n-html>本应用 <strong>不会主动收集、上传或分享任何个人数据或行为数据</strong>。所有用户信息（如账目、流水、备注等）都仅保存在您的设备本地，不传输到任何服务器或第三方。不会进行云同步、上传备份或后台收集。</p>
 
-        <h2>3. 本地存储说明</h2>
-        <p>本应用所保存的所有信息均储存在用户设备本地存储位置（例如本地数据库、系统存储等）。只有用户本人可以访问和管理这些本地数据，开发者无法访问这些内容。</p>
+        <h2 data-i18n="localStorageTitle">3. 本地存储说明</h2>
+        <p data-i18n="localStorage">本应用所保存的所有信息均储存在用户设备本地存储位置（例如本地数据库、系统存储等）。只有用户本人可以访问和管理这些本地数据，开发者无法访问这些内容。</p>
 
-        <h2>4. 应用权限</h2>
-        <p>本应用不会请求任何与数据上传、追踪、广告相关的权限。除非用户在设备设置中自行开启某些系统权限，否则本应用不会访问您的联系人、位置、相册或其他设备敏感数据。</p>
+        <h2 data-i18n="permissionsTitle">4. 应用权限</h2>
+        <p data-i18n="permissions">本应用不会请求任何与数据上传、追踪、广告相关的权限。除非用户在设备设置中自行开启某些系统权限，否则本应用不会访问您的联系人、位置、相册或其他设备敏感数据。</p>
 
-        <h2>5. 第三方服务</h2>
-        <p>本应用 <strong>不集成第三方广告 SDK、统计 SDK 或分析服务</strong>。因此不会将任何数据发送到第三方服务。</p>
+        <h2 data-i18n="thirdPartyTitle">5. 第三方服务</h2>
+        <p data-i18n="thirdParty" data-i18n-html>本应用 <strong>不集成第三方广告 SDK、统计 SDK 或分析服务</strong>。因此不会将任何数据发送到第三方服务。</p>
 
-        <h2>6. 联系方式</h2>
-        <p>如对本隐私政策有任何疑问或建议，请通过以下方式联系我们：</p>
+        <h2 data-i18n="contactTitle">6. 联系方式</h2>
+        <p data-i18n="contactDesc">如对本隐私政策有任何疑问或建议，请通过以下方式联系我们：</p>
         <ul>
-            <li>📧 邮箱：<a href="mailto:rein_gs584@163.com">rein_gs584@163.com</a></li>
+            <li><span data-i18n="email">📧 邮箱：</span><a href="mailto:rein_gs584@163.com">rein_gs584@163.com</a></li>
         </ul>
 
-        <p>感谢您使用 Numilo！</p>
+        <p data-i18n="thanks">感谢您使用 Numilo！</p>
     </div>
+    
+    <script src="lang.js"></script>
+    <script src="i18n.js"></script>
 </body>
 </html>
