@@ -8,7 +8,8 @@
         body { font-family: Arial, sans-serif; line-height: 1.6; margin: 0; padding: 20px; background: #f9f9f9; }
         .container { max-width: 800px; margin: auto; background: #fff; padding: 20px; border-radius: 8px; }
         .lang-selector { text-align: right; margin-bottom: 20px; }
-        .lang-selector select { padding: 8px 12px; font-size: 14px; border: 1px solid #ddd; border-radius: 4px; background: #fff; cursor: pointer; }
+        .lang-selector select { padding: 8px 12px; font-size: 14px; border: 1px solid #ddd; border-radius: 4px; background: #fff; cursor: pointer; max-width: 100%; }
+        [dir="rtl"] .section-body ul { padding-right: 1.2em; padding-left: 0; }
         h1 { color: #333; }
         p, .section-body { color: #555; }
         .section-body ul { margin: 0.5em 0; padding-left: 1.2em; }
@@ -19,11 +20,7 @@
 <body data-page="privacy">
     <div class="container">
         <div class="lang-selector">
-            <select id="langSelector">
-                <option value="zh-CN">简体中文</option>
-                <option value="zh-HK">繁體中文</option>
-                <option value="en">English</option>
-            </select>
+            <select id="langSelector" aria-label="Language"></select>
         </div>
         
         <h1 data-i18n="title">Numilo 隐私政策</h1>
@@ -53,7 +50,11 @@
         <p data-i18n="thanks">感谢您使用 Numilo！</p>
     </div>
     
+    <script src="languages.js"></script>
     <script src="lang.js"></script>
+    <script src="lang-extra.js"></script>
+    <script src="lang-extra-2.js"></script>
+    <script src="lang-extra-3.js"></script>
     <script src="i18n.js"></script>
 </body>
 </html>

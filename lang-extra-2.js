@@ -1,0 +1,207 @@
+// 扩展语言翻译（续）
+Object.assign(translations, {
+    hi: {
+        index: {
+            title: 'Numilo सहायता',
+            welcome: 'Numilo में आपका स्वागत है। हम आपको स्थिर और स्पष्ट लेखा रिकॉर्डिंग और विश्लेषण अनुभव प्रदान करने के लिए प्रतिबद्ध हैं।',
+            contact: '📩 हमसे संपर्क करें',
+            contactDesc: 'यदि आपको कोई समस्या, सुझाव या प्रतिक्रिया मिलती है, तो कृपया निम्नलिखित तरीकों से हमसे संपर्क करें:',
+            email: '📧 ईमेल: ',
+            faq: '❓ अक्सर पूछे जाने वाले प्रश्न',
+            faq1q: 'प्र: बिलों का बैकअप कैसे लें?',
+            faq1a: 'उ: कृपया ऐप में सेटिंग्स → बैकअप प्रबंधन में संबंधित सुविधाएँ देखें।',
+            faq2q: 'प्र: गोपनीयता नीति कहाँ देख सकते हैं?',
+            faq2a: 'उ: कृपया शीर्ष मेनू में "गोपनीयता नीति" लिंक पर क्लिक करें, या <a href="privacy.html">गोपनीयता नीति</a> पृष्ठ पर जाएँ।',
+            otherHelp: '🛠 अन्य सहायता',
+            otherHelpDesc: 'अधिक सहायता के लिए, कृपया ईमेल में अपने डिवाइस की जानकारी और समस्या का विवरण शामिल करें, हम जल्द से जल्द जवाब देंगे।'
+        },
+        privacy: {
+            title: 'Numilo गोपनीयता नीति',
+            effectiveDate: 'प्रभावी तिथि: ',
+            introTitle: '1. परिचय',
+            intro: 'Numilo (जिसे आगे "यह ऐप" कहा गया है) में आपका स्वागत है। हम उपयोगकर्ता की गोपनीयता और डेटा सुरक्षा को महत्व देते हैं। यह गोपनीयता नीति बताती है कि हम आपकी जानकारी को कैसे संभालते हैं।',
+            dataCollectionTitle: '2. डेटा संग्रह',
+            dataCollection: 'यह ऐप <strong>आपकी पहचान संबंधी जानकारी एकत्र नहीं करता</strong> (जैसे नाम, ईमेल या फ़ोन नंबर) और आपकी पहचान को एकत्र की गई जानकारी से जोड़ता नहीं है।<br><br>इस ऐप में आप जो व्यावसायिक डेटा दर्ज करते हैं (जैसे खाते, लेनदेन और नोट्स) वह <strong>केवल आपके डिवाइस पर संग्रहीत</strong> होता है। इसे हमारे सर्वर पर अपलोड नहीं किया जाता और क्लाउड सिंक के लिए उपयोग नहीं किया जाता।<br><br>ऐप अनुभव और स्थिरता में सुधार के लिए, यह ऐप <strong>गुमनाम रूप से</strong> निम्नलिखित जानकारी एकत्र करता है:<ul><li><strong>उपयोग जानकारी</strong>: जैसे फ़ीचर उपयोग की आवृत्ति और स्क्रीन दृश्य, यह समझने के लिए कि ऐप का उपयोग कैसे किया जाता है;</li><li><strong>क्रैश और डायग्नोस्टिक जानकारी</strong>: जैसे ऐप क्रैश होने पर त्रुटि लॉग, डिवाइस मॉडल और OS संस्करण, समस्याओं का निदान और सुधार करने के लिए।</li></ul>यह जानकारी <strong>आपकी व्यक्तिगत पहचान से जुड़ी नहीं है</strong>, और हम इससे आपकी पहचान नहीं कर सकते।',
+            localStorageTitle: '3. स्थानीय संग्रहण',
+            localStorage: 'इस ऐप द्वारा सहेजी गई सभी जानकारी उपयोगकर्ता के डिवाइस पर स्थानीय रूप से संग्रहीत होती है (जैसे स्थानीय डेटाबेस या सिस्टम स्टोरेज)। केवल उपयोगकर्ता ही इस स्थानीय डेटा तक पहुँच और प्रबंधन कर सकता है, डेवलपर इस सामग्री तक नहीं पहुँच सकता।',
+            permissionsTitle: '4. ऐप अनुमतियाँ',
+            permissions: 'यह ऐप विज्ञापन से संबंधित कोई अनुमति नहीं मांगता। जब तक उपयोगकर्ता डिवाइस सेटिंग्स में कुछ सिस्टम अनुमतियाँ सक्षम नहीं करता, यह ऐप आपके संपर्कों, स्थान, फ़ोटो एल्बम या अन्य संवेदनशील डिवाइस डेटा तक नहीं पहुँचेगा।',
+            thirdPartyTitle: '5. तृतीय-पक्ष सेवाएँ',
+            thirdParty: 'यह ऐप <strong>तृतीय-पक्ष विज्ञापन SDK एकीकृत नहीं करता</strong> और आपके लेखा या अन्य व्यावसायिक डेटा तृतीय पक्षों को नहीं भेजता। एकत्रित उपयोग और डायग्नोस्टिक जानकारी का उपयोग केवल उत्पाद में सुधार और समस्या निवारण के लिए किया जाता है।',
+            contactTitle: '6. संपर्क',
+            contactDesc: 'यदि इस गोपनीयता नीति के बारे में आपके कोई प्रश्न या सुझाव हैं, तो कृपया निम्नलिखित तरीकों से हमसे संपर्क करें:',
+            email: '📧 ईमेल: ',
+            thanks: 'Numilo का उपयोग करने के लिए धन्यवाद!'
+        }
+    },
+    id: {
+        index: {
+            title: 'Dukungan Numilo',
+            welcome: 'Selamat datang di Numilo. Kami berkomitmen memberikan pengalaman pencatatan dan analisis keuangan yang stabil dan jelas.',
+            contact: '📩 Hubungi Kami',
+            contactDesc: 'Jika Anda mengalami masalah, saran, atau masukan, hubungi kami melalui cara berikut:',
+            email: '📧 Email: ',
+            faq: '❓ FAQ',
+            faq1q: 'T: Bagaimana cara mencadangkan tagihan?',
+            faq1a: 'J: Silakan periksa Pengaturan → Manajemen Cadangan di aplikasi untuk fitur terkait.',
+            faq2q: 'T: Di mana saya dapat melihat kebijakan privasi?',
+            faq2a: 'J: Klik tautan "Kebijakan Privasi" di menu atas, atau kunjungi halaman <a href="privacy.html">Kebijakan Privasi</a>.',
+            otherHelp: '🛠 Bantuan Lainnya',
+            otherHelpDesc: 'Untuk bantuan lebih lanjut, sertakan informasi perangkat dan deskripsi masalah dalam email, dan kami akan membalas secepatnya.'
+        },
+        privacy: {
+            title: 'Kebijakan Privasi Numilo',
+            effectiveDate: 'Tanggal Berlaku: ',
+            introTitle: '1. Pendahuluan',
+            intro: 'Selamat datang di Numilo (selanjutnya disebut "aplikasi ini"). Kami menghargai privasi pengguna dan keamanan data. Kebijakan privasi ini menjelaskan bagaimana kami menangani informasi Anda.',
+            dataCollectionTitle: '2. Pengumpulan Data',
+            dataCollection: 'Aplikasi ini <strong>tidak mengumpulkan informasi identitas Anda</strong> (seperti nama, email, atau nomor telepon) dan tidak menghubungkan identitas Anda dengan informasi yang dikumpulkan.<br><br>Data bisnis yang Anda catat di aplikasi ini (seperti akun, transaksi, dan catatan) <strong>hanya disimpan di perangkat Anda</strong>. Data tersebut tidak diunggah ke server kami dan tidak digunakan untuk sinkronisasi cloud.<br><br>Untuk meningkatkan pengalaman dan stabilitas aplikasi, aplikasi ini <strong>mengumpulkan secara anonim</strong> informasi berikut:<ul><li><strong>Informasi penggunaan</strong>: seperti frekuensi penggunaan fitur dan tampilan layar, untuk memahami bagaimana aplikasi digunakan;</li><li><strong>Informasi crash dan diagnostik</strong>: seperti log kesalahan saat aplikasi crash, model perangkat, dan versi OS, untuk mendiagnosis dan memperbaiki masalah.</li></ul>Informasi ini <strong>tidak terkait dengan identitas pribadi Anda</strong>, dan kami tidak dapat mengidentifikasi Anda darinya.',
+            localStorageTitle: '3. Penyimpanan Lokal',
+            localStorage: 'Semua informasi yang disimpan oleh aplikasi ini disimpan secara lokal di perangkat pengguna (misalnya database lokal atau penyimpanan sistem). Hanya pengguna yang dapat mengakses dan mengelola data lokal ini, dan pengembang tidak dapat mengakses konten ini.',
+            permissionsTitle: '4. Izin Aplikasi',
+            permissions: 'Aplikasi ini tidak meminta izin terkait iklan. Kecuali pengguna mengaktifkan izin sistem tertentu di pengaturan perangkat, aplikasi ini tidak akan mengakses kontak, lokasi, album foto, atau data sensitif perangkat lainnya.',
+            thirdPartyTitle: '5. Layanan Pihak Ketiga',
+            thirdParty: 'Aplikasi ini <strong>tidak mengintegrasikan SDK iklan pihak ketiga</strong> dan tidak mengirim data akuntansi atau data bisnis lainnya kepada pihak ketiga. Informasi penggunaan dan diagnostik yang dikumpulkan hanya digunakan untuk meningkatkan produk dan memecahkan masalah.',
+            contactTitle: '6. Kontak',
+            contactDesc: 'Jika Anda memiliki pertanyaan atau saran tentang kebijakan privasi ini, hubungi kami melalui cara berikut:',
+            email: '📧 Email: ',
+            thanks: 'Terima kasih telah menggunakan Numilo!'
+        }
+    },
+    it: {
+        index: {
+            title: 'Supporto Numilo',
+            welcome: 'Benvenuto in Numilo. Ci impegniamo a offrirti un\'esperienza stabile e chiara di registrazione e analisi contabile.',
+            contact: '📩 Contattaci',
+            contactDesc: 'Se riscontri problemi, suggerimenti o feedback, contattaci tramite i seguenti metodi:',
+            email: '📧 Email: ',
+            faq: '❓ FAQ',
+            faq1q: 'D: Come eseguire il backup delle fatture?',
+            faq1a: 'R: Controlla Impostazioni → Gestione backup nell\'app per le funzioni correlate.',
+            faq2q: 'D: Dove posso consultare l\'informativa sulla privacy?',
+            faq2a: 'R: Fai clic sul link "Informativa sulla privacy" nel menu in alto o visita la pagina <a href="privacy.html">Informativa sulla privacy</a>.',
+            otherHelp: '🛠 Altro aiuto',
+            otherHelpDesc: 'Per ulteriore assistenza, includi le informazioni del dispositivo e una descrizione del problema nell\'email e ti risponderemo il prima possibile.'
+        },
+        privacy: {
+            title: 'Informativa sulla privacy di Numilo',
+            effectiveDate: 'Data di entrata in vigore: ',
+            introTitle: '1. Introduzione',
+            intro: 'Benvenuto in Numilo (di seguito "questa app"). Teniamo in grande considerazione la privacy degli utenti e la sicurezza dei dati. Questa informativa sulla privacy spiega come gestiamo le tue informazioni.',
+            dataCollectionTitle: '2. Raccolta dei dati',
+            dataCollection: 'Questa app <strong>non raccoglie le tue informazioni identificative</strong> (come nome, email o numero di telefono) e non collega la tua identità alle informazioni raccolte.<br><br>I dati aziendali che registri in questa app (come conti, transazioni e note) sono <strong>archiviati solo sul tuo dispositivo</strong>. Non vengono caricati sui nostri server e non vengono utilizzati per la sincronizzazione cloud.<br><br>Per migliorare l\'esperienza e la stabilità dell\'app, questa app <strong>raccoglie in modo anonimo</strong> le seguenti informazioni:<ul><li><strong>Informazioni sull\'utilizzo</strong>: come la frequenza di utilizzo delle funzionalità e le visualizzazioni delle schermate, per capire come viene utilizzata l\'app;</li><li><strong>Informazioni su crash e diagnostica</strong>: come i log degli errori in caso di crash, il modello del dispositivo e la versione del sistema operativo, per diagnosticare e risolvere i problemi.</li></ul>Queste informazioni <strong>non sono collegate alla tua identità personale</strong> e non possiamo identificarti da esse.',
+            localStorageTitle: '3. Archiviazione locale',
+            localStorage: 'Tutte le informazioni salvate da questa app sono archiviate localmente sul dispositivo dell\'utente (ad esempio database locale o archiviazione di sistema). Solo l\'utente può accedere e gestire questi dati locali; lo sviluppatore non può accedere a questo contenuto.',
+            permissionsTitle: '4. Autorizzazioni dell\'app',
+            permissions: 'Questa app non richiede autorizzazioni relative alla pubblicità. A meno che l\'utente non attivi determinate autorizzazioni di sistema nelle impostazioni del dispositivo, l\'app non accederà ai contatti, alla posizione, all\'album fotografico o ad altri dati sensibili del dispositivo.',
+            thirdPartyTitle: '5. Servizi di terze parti',
+            thirdParty: 'Questa app <strong>non integra SDK pubblicitari di terze parti</strong> e non invia i tuoi dati contabili o altri dati aziendali a terze parti. Le informazioni di utilizzo e diagnostiche raccolte vengono utilizzate solo per migliorare il prodotto e risolvere i problemi.',
+            contactTitle: '6. Contatti',
+            contactDesc: 'Se hai domande o suggerimenti su questa informativa sulla privacy, contattaci tramite i seguenti metodi:',
+            email: '📧 Email: ',
+            thanks: 'Grazie per aver usato Numilo!'
+        }
+    },
+    ja: {
+        index: {
+            title: 'Numilo サポート',
+            welcome: 'Numilo へようこそ。安定した分かりやすい家計簿記録と分析体験を提供することをお約束します。',
+            contact: '📩 お問い合わせ',
+            contactDesc: '問題、提案、フィードバックがある場合は、以下の方法でお問い合わせください：',
+            email: '📧 メール：',
+            faq: '❓ よくある質問',
+            faq1q: 'Q: 請求書をバックアップするには？',
+            faq1a: 'A: アプリ内の設定 → バックアップ管理で関連機能をご確認ください。',
+            faq2q: 'Q: プライバシーポリシーはどこで見られますか？',
+            faq2a: 'A: 上部メニューの「プライバシーポリシー」リンクをクリックするか、<a href="privacy.html">プライバシーポリシー</a>ページにアクセスしてください。',
+            otherHelp: '🛠 その他のヘルプ',
+            otherHelpDesc: 'さらにサポートが必要な場合は、メールにデバイス情報と問題の説明を添付してください。できるだけ早く返信いたします。'
+        },
+        privacy: {
+            title: 'Numilo プライバシーポリシー',
+            effectiveDate: '発効日：',
+            introTitle: '1. はじめに',
+            intro: 'Numilo（以下「本アプリ」）へようこそ。私たちはユーザーのプライバシーとデータセキュリティを重視しています。本プライバシーポリシーは、お客様の情報をどのように取り扱うかを説明するものです。',
+            dataCollectionTitle: '2. データの収集',
+            dataCollection: '本アプリは<strong>お客様の身元情報</strong>（氏名、メールアドレス、電話番号など）を<strong>収集せず</strong>、収集した情報とお客様の身元を関連付けることもありません。<br><br>本アプリで記録する業務データ（口座、取引、メモなど）は<strong>お客様のデバイスにのみ保存</strong>されます。当社のサーバーにアップロードされることはなく、クラウド同期にも使用されません。<br><br>アプリの体験と安定性を向上させるため、本アプリは以下の情報を<strong>匿名で収集</strong>します：<ul><li><strong>利用情報</strong>：機能の使用頻度や画面表示など、アプリの利用状況を把握するため；</li><li><strong>クラッシュおよび診断情報</strong>：アプリクラッシュ時のエラーログ、デバイスモデル、OSバージョンなど、問題の診断と修正のため。</li></ul>これらの情報は<strong>お客様の個人の身元と関連付けられません</strong>。当社はこれらの情報からお客様を特定することはできません。',
+            localStorageTitle: '3. ローカルストレージ',
+            localStorage: '本アプリが保存するすべての情報は、ユーザーのデバイスのローカルストレージ（ローカルデータベースやシステムストレージなど）に保存されます。これらのローカルデータにアクセスして管理できるのはユーザー本人のみであり、開発者はこの内容にアクセスできません。',
+            permissionsTitle: '4. アプリの権限',
+            permissions: '本アプリは広告に関連する権限を要求しません。ユーザーがデバイス設定で特定のシステム権限を有効にしない限り、本アプリは連絡先、位置情報、フォトアルバム、その他の機密性の高いデバイスデータにアクセスしません。',
+            thirdPartyTitle: '5. 第三者サービス',
+            thirdParty: '本アプリは<strong>第三者の広告SDKを統合しておらず</strong>、会計データやその他の業務データを第三者に送信することもありません。収集された利用情報および診断情報は、製品の改善と問題のトラブルシューティングにのみ使用されます。',
+            contactTitle: '6. お問い合わせ',
+            contactDesc: '本プライバシーポリシーに関するご質問やご提案がございましたら、以下の方法でお問い合わせください：',
+            email: '📧 メール：',
+            thanks: 'Numilo をご利用いただきありがとうございます！'
+        }
+    },
+    ko: {
+        index: {
+            title: 'Numilo 지원',
+            welcome: 'Numilo에 오신 것을 환영합니다. 안정적이고 명확한 가계부 기록 및 분석 경험을 제공하기 위해 최선을 다하고 있습니다.',
+            contact: '📩 문의하기',
+            contactDesc: '문제, 제안 또는 피드백이 있으시면 다음 방법으로 문의해 주세요:',
+            email: '📧 이메일: ',
+            faq: '❓ 자주 묻는 질문',
+            faq1q: 'Q: 청구서를 어떻게 백업하나요?',
+            faq1a: 'A: 앱 내 설정 → 백업 관리에서 관련 기능을 확인해 주세요.',
+            faq2q: 'Q: 개인정보 처리방침은 어디에서 볼 수 있나요?',
+            faq2a: 'A: 상단 메뉴의 "개인정보 처리방침" 링크를 클릭하거나 <a href="privacy.html">개인정보 처리방침</a> 페이지를 방문해 주세요.',
+            otherHelp: '🛠 기타 도움말',
+            otherHelpDesc: '추가 도움이 필요하시면 이메일에 기기 정보와 문제 설명을 첨부해 주시면 최대한 빨리 답변드리겠습니다.'
+        },
+        privacy: {
+            title: 'Numilo 개인정보 처리방침',
+            effectiveDate: '시행일: ',
+            introTitle: '1. 소개',
+            intro: 'Numilo(이하 "본 앱")에 오신 것을 환영합니다. 우리는 사용자의 개인정보 보호와 데이터 보안을 중요하게 생각합니다. 본 개인정보 처리방침은 귀하의 정보를 어떻게 처리하는지 설명합니다.',
+            dataCollectionTitle: '2. 데이터 수집',
+            dataCollection: '본 앱은 <strong>귀하의 신원 정보</strong>(이름, 이메일, 전화번호 등)를 <strong>수집하지 않으며</strong>, 수집한 정보와 귀하의 신원을 연결하지 않습니다.<br><br>본 앱에서 기록하는 비즈니스 데이터(계정, 거래, 메모 등)는 <strong>귀하의 기기에만 저장</strong>됩니다. 당사 서버에 업로드되지 않으며 클라우드 동기화에도 사용되지 않습니다.<br><br>앱 경험과 안정성을 개선하기 위해 본 앱은 다음 정보를 <strong>익명으로 수집</strong>합니다:<ul><li><strong>사용 정보</strong>: 기능 사용 빈도, 화면 조회 등 앱 사용 방식을 이해하기 위함;</li><li><strong>충돌 및 진단 정보</strong>: 앱 충돌 시 오류 로그, 기기 모델, OS 버전 등 문제 진단 및 수정을 위함.</li></ul>이 정보는 <strong>귀하의 개인 신원과 연결되지 않으며</strong>, 당사는 이를 통해 귀하를 식별할 수 없습니다.',
+            localStorageTitle: '3. 로컬 저장',
+            localStorage: '본 앱이 저장하는 모든 정보는 사용자 기기의 로컬 저장소(로컬 데이터베이스, 시스템 저장소 등)에 저장됩니다. 로컬 데이터에 접근하고 관리할 수 있는 것은 사용자 본인뿐이며, 개발자는 이 내용에 접근할 수 없습니다.',
+            permissionsTitle: '4. 앱 권한',
+            permissions: '본 앱은 광고 관련 권한을 요청하지 않습니다. 사용자가 기기 설정에서 특정 시스템 권한을 활성화하지 않는 한, 본 앱은 연락처, 위치, 사진 앨범 또는 기타 민감한 기기 데이터에 접근하지 않습니다.',
+            thirdPartyTitle: '5. 제3자 서비스',
+            thirdParty: '본 앱은 <strong>제3자 광고 SDK를 통합하지 않으며</strong>, 회계 또는 기타 비즈니스 데이터를 제3자에게 전송하지 않습니다. 수집된 사용 및 진단 정보는 제품 개선과 문제 해결에만 사용됩니다.',
+            contactTitle: '6. 문의',
+            contactDesc: '본 개인정보 처리방침에 대한 질문이나 제안이 있으시면 다음 방법으로 문의해 주세요:',
+            email: '📧 이메일: ',
+            thanks: 'Numilo를 이용해 주셔서 감사합니다!'
+        }
+    },
+    ms: {
+        index: {
+            title: 'Sokongan Numilo',
+            welcome: 'Selamat datang ke Numilo. Kami komited untuk memberikan pengalaman perakaunan dan analisis yang stabil dan jelas.',
+            contact: '📩 Hubungi Kami',
+            contactDesc: 'Jika anda menghadapi masalah, cadangan atau maklum balas, sila hubungi kami melalui cara berikut:',
+            email: '📧 E-mel: ',
+            faq: '❓ Soalan Lazim',
+            faq1q: 'S: Bagaimana untuk membuat sandaran bil?',
+            faq1a: 'J: Sila semak Tetapan → Pengurusan Sandaran dalam aplikasi untuk ciri berkaitan.',
+            faq2q: 'S: Di manakah saya boleh melihat dasar privasi?',
+            faq2a: 'J: Sila klik pautan "Dasar Privasi" dalam menu atas, atau lawati halaman <a href="privacy.html">Dasar Privasi</a>.',
+            otherHelp: '🛠 Bantuan Lain',
+            otherHelpDesc: 'Untuk bantuan lanjut, sila sertakan maklumat peranti dan penerangan masalah dalam e-mel, dan kami akan membalas secepat mungkin.'
+        },
+        privacy: {
+            title: 'Dasar Privasi Numilo',
+            effectiveDate: 'Tarikh Berkuat Kuasa: ',
+            introTitle: '1. Pengenalan',
+            intro: 'Selamat datang ke Numilo (selepas ini dirujuk sebagai "aplikasi ini"). Kami menghargai privasi pengguna dan keselamatan data. Dasar privasi ini menerangkan bagaimana kami mengendalikan maklumat anda.',
+            dataCollectionTitle: '2. Pengumpulan Data',
+            dataCollection: 'Aplikasi ini <strong>tidak mengumpul maklumat identiti anda</strong> (seperti nama, e-mel atau nombor telefon) dan tidak menghubungkan identiti anda dengan maklumat yang dikumpul.<br><br>Data perniagaan yang anda rekod dalam aplikasi ini (seperti akaun, transaksi dan nota) <strong>hanya disimpan pada peranti anda</strong>. Ia tidak dimuat naik ke pelayan kami dan tidak digunakan untuk penyegerakan awan.<br><br>Untuk meningkatkan pengalaman dan kestabilan aplikasi, aplikasi ini <strong>mengumpul secara anonim</strong> maklumat berikut:<ul><li><strong>Maklumat penggunaan</strong>: seperti kekerapan penggunaan ciri dan paparan skrin, untuk memahami cara aplikasi digunakan;</li><li><strong>Maklumat ranap dan diagnostik</strong>: seperti log ralat apabila aplikasi ranap, model peranti dan versi OS, untuk mendiagnosis dan membetulkan masalah.</li></ul>Maklumat ini <strong>tidak dikaitkan dengan identiti peribadi anda</strong>, dan kami tidak dapat mengenal pasti anda daripadanya.',
+            localStorageTitle: '3. Penyimpanan Tempatan',
+            localStorage: 'Semua maklumat yang disimpan oleh aplikasi ini disimpan secara tempatan pada peranti pengguna (contohnya pangkalan data tempatan atau storan sistem). Hanya pengguna boleh mengakses dan mengurus data tempatan ini, dan pembangun tidak boleh mengakses kandungan ini.',
+            permissionsTitle: '4. Kebenaran Aplikasi',
+            permissions: 'Aplikasi ini tidak meminta sebarang kebenaran berkaitan iklan. Melainkan pengguna mendayakan kebenaran sistem tertentu dalam tetapan peranti, aplikasi ini tidak akan mengakses kenalan, lokasi, album foto atau data sensitif peranti lain.',
+            thirdPartyTitle: '5. Perkhidmatan Pihak Ketiga',
+            thirdParty: 'Aplikasi ini <strong>tidak mengintegrasikan SDK iklan pihak ketiga</strong> dan tidak menghantar data perakaunan atau data perniagaan lain anda kepada pihak ketiga. Maklumat penggunaan dan diagnostik yang dikumpul hanya digunakan untuk meningkatkan produk dan menyelesaikan masalah.',
+            contactTitle: '6. Hubungi',
+            contactDesc: 'Jika anda mempunyai sebarang soalan atau cadangan tentang dasar privasi ini, sila hubungi kami melalui cara berikut:',
+            email: '📧 E-mel: ',
+            thanks: 'Terima kasih kerana menggunakan Numilo!'
+        }
+    }
+});

@@ -1,64 +1,63 @@
 // 国际化脚本
 (function() {
-    // 获取当前语言，优先从localStorage，其次从URL参数，最后从浏览器语言
     function getCurrentLanguage() {
         const urlParams = new URLSearchParams(window.location.search);
-        const langFromUrl = urlParams.get('lang');
+
+        // zh-Hans: privacy.html（无 lang 参数）固定为简体中文
+        if (!urlParams.has('lang')) {
+            return 'zh-CN';
+        }
+
+        const langFromUrl = normalizeLocale(urlParams.get('lang'));
         if (langFromUrl && translations[langFromUrl]) {
             return langFromUrl;
         }
-        
-        const langFromStorage = localStorage.getItem('preferredLanguage');
-        if (langFromStorage && translations[langFromStorage]) {
-            return langFromStorage;
-        }
-        
-        // 检测浏览器语言
-        const browserLang = navigator.language || navigator.userLanguage;
-        if (browserLang.startsWith('zh-TW') || browserLang.startsWith('zh-HK')) {
-            return 'zh-HK';
-        } else if (browserLang.startsWith('zh')) {
-            return 'zh-CN';
-        } else if (browserLang.startsWith('en')) {
-            return 'en';
-        }
-        
-        return 'zh-CN'; // 默认简体中文
+
+        // 无法识别的 lang 参数回退到英文
+        return 'en';
     }
 
-    // 设置语言
+    function populateLangSelector() {
+        const langSelector = document.getElementById('langSelector');
+        if (!langSelector || langSelector.dataset.populated === 'true') {
+            return;
+        }
+
+        langSelector.innerHTML = LANGUAGE_OPTIONS
+            .filter(function(option) {
+                return translations[option.code];
+            })
+            .map(function(option) {
+                return '<option value="' + option.code + '">' + option.label + '</option>';
+            })
+            .join('');
+        langSelector.dataset.populated = 'true';
+    }
+
     function setLanguage(lang) {
         if (!translations[lang]) return;
         localStorage.setItem('preferredLanguage', lang);
         document.documentElement.lang = lang;
+        document.documentElement.dir = RTL_LANGUAGES.indexOf(lang) !== -1 ? 'rtl' : 'ltr';
         applyTranslations(lang);
     }
 
-    // 应用翻译
     function applyTranslations(lang) {
         const page = document.body.dataset.page;
         const t = translations[lang][page];
         if (!t) return;
 
-        // 更新标题
         document.title = t.title;
 
-        // 更新所有带有data-i18n属性的元素
-        document.querySelectorAll('[data-i18n]').forEach(el => {
+        document.querySelectorAll('[data-i18n]').forEach(function(el) {
             const key = el.dataset.i18n;
             if (t[key] !== undefined) {
                 if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
                     el.value = t[key];
                 } else if (el.hasAttribute('data-i18n-html')) {
                     el.innerHTML = t[key];
-                    // 更新翻译文本中的内部链接，添加语言参数
-                    el.querySelectorAll('a[href*=".html"]').forEach(link => {
-                        const href = link.getAttribute('href');
-                        if (href && (href.includes('privacy.html') || href.includes('index.html'))) {
-                            // 处理相对路径，添加语言参数
-                            const separator = href.includes('?') ? '&' : '?';
-                            link.href = href + separator + 'lang=' + lang;
-                        }
+                    el.querySelectorAll('a[href*=".html"]').forEach(function(link) {
+                        updateLinkLanguage(link, lang);
                     });
                 } else {
                     el.textContent = t[key];
@@ -66,38 +65,49 @@
             }
         });
 
-        // 更新页面中其他内部链接，添加语言参数
-        document.querySelectorAll('a[href*="privacy.html"], a[href*="index.html"]').forEach(link => {
-            const href = link.getAttribute('href');
-            if (href && !href.includes('lang=') && !href.startsWith('mailto:')) {
-                // 处理相对路径，添加语言参数
-                const separator = href.includes('?') ? '&' : '?';
-                link.href = href + separator + 'lang=' + lang;
-            }
+        document.querySelectorAll('a[href*="privacy.html"], a[href*="index.html"]').forEach(function(link) {
+            updateLinkLanguage(link, lang);
         });
 
-        // 更新语言选择器的选中状态
         const langSelector = document.getElementById('langSelector');
         if (langSelector) {
             langSelector.value = lang;
         }
     }
 
-    // 切换语言
+    function updateLinkLanguage(link, lang) {
+        const href = link.getAttribute('href');
+        if (!href || href.startsWith('mailto:')) {
+            return;
+        }
+
+        const url = new URL(href, window.location.href);
+        if (lang === 'zh-CN') {
+            url.searchParams.delete('lang');
+        } else {
+            url.searchParams.set('lang', lang);
+        }
+
+        const nextHref = url.pathname.split('/').pop() + url.search;
+        link.setAttribute('href', nextHref);
+    }
+
     function switchLanguage(lang) {
         setLanguage(lang);
-        // 更新URL但不刷新页面
         const url = new URL(window.location);
-        url.searchParams.set('lang', lang);
+        if (lang === 'zh-CN') {
+            url.searchParams.delete('lang');
+        } else {
+            url.searchParams.set('lang', lang);
+        }
         window.history.replaceState({}, '', url);
     }
 
-    // 初始化
     function init() {
+        populateLangSelector();
         const currentLang = getCurrentLanguage();
         setLanguage(currentLang);
 
-        // 绑定语言选择器事件
         const langSelector = document.getElementById('langSelector');
         if (langSelector) {
             langSelector.addEventListener('change', function() {
@@ -106,17 +116,15 @@
         }
     }
 
-    // 页面加载完成后初始化
     if (document.readyState === 'loading') {
         document.addEventListener('DOMContentLoaded', init);
     } else {
         init();
     }
 
-    // 暴露到全局
     window.i18n = {
         switchLanguage: switchLanguage,
-        getCurrentLanguage: getCurrentLanguage
+        getCurrentLanguage: getCurrentLanguage,
+        normalizeLocale: normalizeLocale
     };
 })();
-
